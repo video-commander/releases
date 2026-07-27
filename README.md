@@ -2,8 +2,9 @@
 
 This repository hosts **official release builds, release notes, and issue tracking** for **Video Commander**, a desktop application for inspecting, debugging, and delivering professional video files.
 
+
 <div align="center">
-  <img width="800" height="534" alt="01_screenshot_mediainfo" src="https://github.com/user-attachments/assets/45ed4540-1325-4257-8dbf-7af9a494ee77" />
+  <img width="1200" height="800" alt="screenshot_inspect_overview" src="https://github.com/user-attachments/assets/0d5deaa3-6a9b-41a4-80d0-7a2ee161850c" />
   <p>
     <a href="https://video-commander.com">Website</a> •
     <a href="https://github.com/alfg/video-commander-releases/releases">Downloads</a> •
@@ -16,7 +17,7 @@ This repository hosts **official release builds, release notes, and issue tracki
 > **This is a releases-only repository.**  
 > The application source code lives in a separate private development repository.
 
-## 🚀 What is Video Commander?
+## What is Video Commander?
 
 **Video Commander** is a fast, offline desktop application designed for professional video workflows.
 
@@ -30,15 +31,15 @@ It focuses on **deep media inspection and delivery tooling**, combining low-leve
 * Analyze -> VMAF Quality
 * Preview -> Video Player with metrics
 
-Video Commander is built as a **desktop app** (macOS first), prioritizing performance, transparency, and control.
+Video Commander is built as a **desktop app**, prioritizing performance, transparency, and control.
 
 ---
 
-## 📦 Downloads
+## Downloads
 
 All official builds are published via GitHub Releases:
 
-👉 **View Releases & Download**  
+**View Releases & Download**  
 https://github.com/alfg/video-commander-releases/releases
 
 Each release includes:
@@ -49,7 +50,7 @@ Each release includes:
 
 ---
 
-## 🐞 Issues & Feedback
+## Issues & Feedback
 
 This repository is the **public issue tracker** for Video Commander.
 
