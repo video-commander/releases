@@ -4,7 +4,7 @@ This repository hosts **official release builds, release notes, and issue tracki
 
 
 <div align="center">
-  <img width="1200" height="800" alt="screenshot_inspect_overview" src="https://github.com/user-attachments/assets/0d5deaa3-6a9b-41a4-80d0-7a2ee161850c" />
+  <img width="1200" height="800" alt="screenshot_inspect_overview" src="https://github.com/user-attachments/assets/802b4e4e-30a7-4d2f-9ac7-5c0ea5e221a6" />
   <p>
     <a href="https://video-commander.com">Website</a> •
     <a href="https://github.com/alfg/video-commander-releases/releases">Downloads</a> •
@@ -13,6 +13,7 @@ This repository hosts **official release builds, release notes, and issue tracki
   </p>
   <h2><a href="https://github.com/alfg/video-commander-releases/releases/latest">📦 Latest Release</a></h2>
 </div>
+
 
 > **This is a releases-only repository.**  
 > The application source code lives in a separate private development repository.
@@ -28,7 +29,7 @@ It focuses on **deep media inspection and delivery tooling**, combining low-leve
 * Inspect -> Video probe and manifest inspection tools.
 * Convert -> FFmpeg GUI
 * Delivery -> Media Packaging (FFmpeg, Shaka, Bento4)
-* Analyze -> VMAF Quality
+* Analyze -> VMAF Quality Analysis
 * Preview -> Video Player with metrics
 
 Video Commander is built as a **desktop app**, prioritizing performance, transparency, and control.
